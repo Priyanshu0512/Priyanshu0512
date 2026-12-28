@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="44" viewBox="0 0 820 44">
+  <title>Play Snake ↗ · Use the arrow keys, WASD, or touch controls.</title>
+  <rect width="820" height="44" fill="#0d1117"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><text x="22" y="26" font-size="15" fill="#e6edf3" font-weight="700" letter-spacing="1.2" text-anchor="start">PLAY SNAKE</text><path d="M132 25l9 -9m-9 0h9v9" fill="none" stroke="#a7b5c6" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M152 21H574" fill="none" stroke="#3d4856" stroke-width="1"/><text x="798" y="26" font-size="14" fill="#a7b5c6" font-weight="400" letter-spacing="1.15" text-anchor="end">ARROWS · WASD · TOUCH</text></g>
+</svg>
