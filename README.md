@@ -50,7 +50,7 @@
 <a name="leetcode"></a>
 
 <!-- practice:start -->
-<a href="https://leetcode.com/u/connor0595/"><picture><source media="(max-width: 620px)" srcset="assets/leetcode-mobile.svg"><img width="100%" src="assets/leetcode.svg" alt="LeetCode · connor0595 · 499 solved. Easy 114, Medium 308, Hard 77. Checked 2026-12-29 UTC."></picture></a>
+<a href="https://leetcode.com/u/connor0595/"><picture><source media="(max-width: 620px)" srcset="assets/leetcode-mobile.svg"><img width="100%" src="assets/leetcode.svg" alt="LeetCode · connor0595 · 500 solved. Easy 114, Medium 308, Hard 78. Checked 2026-12-29 UTC."></picture></a>
 <!-- practice:end -->
 
 <a href="https://github.com/Priyanshu0512?tab=repositories"><picture><source media="(max-width: 620px)" srcset="assets/link-all-repos-mobile.svg"><img width="100%" src="assets/link-all-repos.svg" alt="All repositories ↗"></picture></a>
