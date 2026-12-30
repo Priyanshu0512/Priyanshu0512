@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 98" role="img" aria-labelledby="title desc">
-    <title id="title">LeetCode progress</title><desc id="desc">500 solved. Easy 114, Medium 308, Hard 78. Checked 2026-12-30 UTC.</desc>
+    <title id="title">LeetCode progress</title><desc id="desc">502 solved. Easy 116, Medium 308, Hard 78. Checked 2026-12-30 UTC.</desc>
     <style>:root{--paper:#0d1117;--ink:#f0f6fc;--easy:#e6edf3;--medium:#8b949e;--hard:#57606a}
     text{fill:var(--ink);font-family:Menlo,Consolas,monospace}.small{font-size:13px}.v0{fill:var(--easy)}.v1{fill:var(--medium)}.v2{fill:var(--hard)}</style>
     <rect width="380" height="98" fill="var(--paper)"/>
     <text x="14" y="19" font-size="12">LEETCODE / @connor0595</text>
     <path d="M186 18l8 -8m-8 0h8v8" stroke="#a7b5c6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    <text x="14" y="46" style="font:bold 24px Menlo,Consolas,monospace">500 solved</text>
-    <rect class="v0" x="14.00" y="61" width="80.03" height="7"/><rect class="v1" x="94.03" y="61" width="216.22" height="7"/><rect class="v2" x="310.24" y="61" width="54.76" height="7"/><text class="small" x="14" y="85">Easy <tspan font-weight="bold">114</tspan></text><text class="small" x="138" y="85">Medium <tspan font-weight="bold">308</tspan></text><text class="small" x="262" y="85">Hard <tspan font-weight="bold">78</tspan></text></svg>
+    <text x="14" y="46" style="font:bold 24px Menlo,Consolas,monospace">502 solved</text>
+    <rect class="v0" x="14.00" y="61" width="81.11" height="7"/><rect class="v1" x="95.11" y="61" width="215.35" height="7"/><rect class="v2" x="310.46" y="61" width="54.54" height="7"/><text class="small" x="14" y="85">Easy <tspan font-weight="bold">116</tspan></text><text class="small" x="138" y="85">Medium <tspan font-weight="bold">308</tspan></text><text class="small" x="262" y="85">Hard <tspan font-weight="bold">78</tspan></text></svg>
