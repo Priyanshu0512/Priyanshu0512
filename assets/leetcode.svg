@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 80" role="img" aria-labelledby="title desc">
-    <title id="title">LeetCode progress</title><desc id="desc">503 solved. Easy 117, Medium 308, Hard 78. Checked 2026-12-31 UTC.</desc>
+    <title id="title">LeetCode progress</title><desc id="desc">503 solved. Easy 117, Medium 308, Hard 78. Checked 2027-01-01 UTC.</desc>
     <style>:root{--paper:#0d1117;--ink:#f0f6fc;--easy:#e6edf3;--medium:#8b949e;--hard:#57606a}
     text{fill:var(--ink);font-family:Menlo,Consolas,monospace}.small{font-size:16px}.v0{fill:var(--easy)}.v1{fill:var(--medium)}.v2{fill:var(--hard)}</style>
     <rect width="820" height="80" fill="var(--paper)"/>
